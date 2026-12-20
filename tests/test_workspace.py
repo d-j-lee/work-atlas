@@ -681,6 +681,13 @@ class TestRepoSessions(WorkspaceCase):
 
 
 class TestTemplateGuard(unittest.TestCase):
+    def test_agent_rules_only_at_repository_root(self):
+        from atlas import check
+        self.assertTrue(check.template_allows("AGENTS.md"))
+        for path in ("data/AGENTS.md", "inbox/AGENTS.md", "AGENTS.local.md"):
+            with self.subTest(path=path):
+                self.assertFalse(check.template_allows(path))
+
     def test_workspace_files_allowed_and_example_root_is_placeholder(self):
         from atlas import check
         self.assertTrue(check.template_allows("method/workspace/WORK.md"))

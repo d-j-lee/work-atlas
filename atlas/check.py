@@ -100,7 +100,7 @@ TEMPLATE_ALLOWED = [
     ".claude/settings.json", ".gitattributes", ".githooks/pre-commit", ".github/workflows/*.yml",
     ".gitignore", ".template", "LICENSE", "requirements.txt", "pyproject.toml", "atlas.example.toml",
     "README.md", "CONCEPTS.md", "METHODOLOGY.md", "ARCHITECTURE.md", "BOOTSTRAP.md", "CLAUDE.md", "CHANGELOG.md", "EVALUATION.md",
-    "WORKSPACE.md", "method/workspace/*.md",
+    "AGENTS.md", "WORKSPACE.md", "method/workspace/*.md",
     "method/annotation.schema.json", "method/observation.schema.json", "method/codebook.yaml",
     "method/policy.md", "method/schema.md", "method/prompts/*.md", "method/skill/atlas/SKILL.md",
     "method/categories.yaml", "CHANNELS.md", "method/recipes/*.py",
